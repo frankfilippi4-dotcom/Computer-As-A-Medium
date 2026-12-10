@@ -2,7 +2,7 @@
 
 Final 
 
-Playthrough Videos: https://studio.youtube.com/video/pC5xd8LCQRc/edit
+Playthrough Videos: https://youtu.be/pC5xd8LCQRc
 
 Task Credits:
 
